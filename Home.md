@@ -4,4 +4,8 @@ Welcome to the jukeBox Api wiki!
 ### End Points
 [REST API Endpoints](https://github.com/eliasaboufarah02/jukeBox/wiki/REST-API-Documentation)
 ### Heroku Hosting
-The REST API is already hosted on Heroku: [API is hosted here](https://jukebox-backend-g7g.herokuapp.com) and can be accessed through a GET request that follows the guidelines set forth on the Rest API Documentation page.
+The REST API is already hosted on Heroku: [API is hosted here](https://jukebox-backend-g7g.herokuapp.com) and can be accessed through a GET request that follows the guidelines set forth on the Rest API Documentation page. 
+
+(Please allow Heroku a moment at the first GET request while Heroku starts the Application. After the first call, latency and wait time will drop significantly.)
+### Project Configuration
+The project repository has been set up using Gradle and Spring Boot.
