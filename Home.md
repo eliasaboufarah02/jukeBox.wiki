@@ -1,1 +1,1 @@
-Welcome to the jukeBox wiki!
+Welcome to the jukeBox Api wiki!
